@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <title>Столицы мира</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="topbar">
+        <select id="mode" aria-label="Выбор режима изучения"></select>
+      </header>
+
+      <section class="question" aria-live="polite">
+        <p class="eyebrow" id="question-type"></p>
+        <h1 id="prompt"></h1>
+        <p class="hint" id="hint"></p>
+      </section>
+
+      <p class="feedback" id="feedback" aria-live="assertive"></p>
+      <section class="answers" id="answers" aria-label="Варианты ответа"></section>
+      <button class="next" id="next" type="button">Следующий вопрос</button>
+    </main>
+
+    <script src="data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
